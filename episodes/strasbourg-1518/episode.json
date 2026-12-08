@@ -1,0 +1,30 @@
+{
+  "topic_id": "doc-001",
+  "slug": "strasbourg-1518",
+  "title_vi": "Dịch Nhảy Múa Strasbourg 1518",
+  "tag_vi": "📜 Phim Tài Liệu Lịch Sử Có Thật · 1518",
+  "source_doc": "Dancing Plague of 1518 (Strasbourg Chronicles / John Waller)",
+  "bgm": "assets/audio/bgm_mystery_strings.mp3",
+  "audio": "assets/audio/narration_1518.mp3",
+  "timings": "assets/audio/timings_1518.json",
+  "board": {
+    "header": "HỒ SƠ LỊCH SỬ · 1518",
+    "subtitle": "STRASBOURG",
+    "theory1_title": "NẤM CỰA GÀ",
+    "theory1_line1": "Độc tố gây ảo giác trong",
+    "theory1_line2": "bánh mì lúa mạch ẩm mốc",
+    "theory2_title": "CUỒNG LOẠN TẬP THỂ",
+    "theory2_line1": "Ám ảnh lời nguyền sau",
+    "theory2_line2": "nhiều năm đói kém & dịch bệnh",
+    "stamp": "1518"
+  },
+  "sentences": [
+    "Tháng bảy năm 1518, một người phụ nữ bước ra con phố đá ở Strasbourg, và bắt đầu nhảy múa không ngừng nghỉ suốt sáu ngày liền.",
+    "Không có nhạc. Không ai ép buộc. Nhưng chỉ một tuần sau, hơn ba mươi người khác cũng bị cuốn theo, rồi lên tới hàng trăm người.",
+    "Thay vì ngăn lại, hội đồng thành phố lại đưa ra quyết định điên rồ nhất lịch sử.",
+    "Họ dựng hẳn sân khấu gỗ, thuê nhạc công thổi sáo đánh trống, để cả đám đông nhảy cho hết bệnh.",
+    "Kết quả là thảm họa. Đám đông ngày càng điên cuồng đến kiệt sức giữa đêm rực lửa.",
+    "Suốt năm trăm năm, giới khoa học tranh cãi: do nấm cựa gà gây ảo giác trong bánh mì lúa mạch, hay do cơn cuồng loạn tập thể sau nhiều năm đói kém?",
+    "Cuối cùng, chính quyền phải cấm nhạc, đưa họ lên đền thờ cầu nguyện, và dịch nhảy múa bí ẩn biến mất, không để lại một lời giải đáp."
+  ]
+}

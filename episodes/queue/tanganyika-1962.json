@@ -1,0 +1,28 @@
+{
+  "topic_id": "doc-003",
+  "slug": "tanganyika-1962",
+  "title_vi": "Đại Dịch Cười Không Thể Dừng 1962",
+  "tag_vi": "📜 Phim Tài Liệu Y Học Có Thật · 1962",
+  "source_doc": "Tanganyika Laughter Epidemic of 1962 (Tanzania Medical Records)",
+  "bgm": "assets/audio/bgm_mystery_strings.mp3",
+  "board": {
+    "header": "HỒ SƠ Y HỌC · 1962",
+    "subtitle": "TANGANYIKA",
+    "theory1_title": "LÂY LAN TÂM LÝ",
+    "theory1_line1": "Áp lực học đường cực đoan",
+    "theory1_line2": "bùng phát thành cơn cuồng cười",
+    "theory2_title": "14 TRƯỜNG ĐÓNG CỬA",
+    "theory2_line1": "Hơn 1.000 người bị cuốn theo",
+    "theory2_line2": "kéo dài suốt 18 tháng liền",
+    "stamp": "1962"
+  },
+  "sentences": [
+    "Tháng giêng năm 1962, tại một trường nội trú ở Tanzania, ba nữ sinh bất ngờ bật cười sằng sặc và không thể nào dừng lại.",
+    "Ban đầu thầy cô tưởng họ chỉ đùa nghịch. Nhưng chỉ vài ngày sau, chín mươi lăm học sinh khác cũng cười đến ngất xỉu và rơi nước mắt.",
+    "Ngôi trường buộc phải đóng cửa khẩn cấp, gửi học sinh về các ngôi làng lân cận để cách ly.",
+    "Nhưng đó lại là sai lầm chí mạng. Tiếng cười lan truyền như bệnh dịch sang cha mẹ, hàng xóm, rồi bùng nổ ra hơn một nghìn người khắp vùng.",
+    "Những cơn cười kéo dài từ vài giờ đến mười sáu ngày liền, kèm theo co giật, hoảng loạn và kiệt sức hoàn toàn.",
+    "Các bác sĩ xét nghiệm máu, nước uống lẫn thức ăn nhưng không tìm thấy bất kỳ loại virus hay chất độc nào.",
+    "Mười tám tháng sau, dịch cười kỳ dị tự biến mất, để lại bằng chứng đáng sợ nhất về sức mạnh của hội chứng cuồng loạn tập thể."
+  ]
+}

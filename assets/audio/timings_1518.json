@@ -1,0 +1,1175 @@
+{
+  "title": "Dịch Nhảy Múa Năm 1518 — Strasbourg",
+  "source": "Historical Documentary (Strasbourg 1518 Chronicles / John Waller)",
+  "voice": "vi-VN-NamMinhNeural",
+  "duration": 51.144,
+  "words": [
+    {
+      "word": "Tháng",
+      "start": 0.1,
+      "end": 0.336
+    },
+    {
+      "word": "bảy",
+      "start": 0.336,
+      "end": 0.536
+    },
+    {
+      "word": "năm",
+      "start": 0.536,
+      "end": 0.678
+    },
+    {
+      "word": "1518",
+      "start": 0.678,
+      "end": 1.845
+    },
+    {
+      "word": "một",
+      "start": 1.999,
+      "end": 2.211
+    },
+    {
+      "word": "người",
+      "start": 2.211,
+      "end": 2.388
+    },
+    {
+      "word": "phụ",
+      "start": 2.388,
+      "end": 2.565
+    },
+    {
+      "word": "nữ",
+      "start": 2.565,
+      "end": 2.753
+    },
+    {
+      "word": "bước",
+      "start": 2.753,
+      "end": 2.977
+    },
+    {
+      "word": "ra",
+      "start": 2.977,
+      "end": 3.119
+    },
+    {
+      "word": "con",
+      "start": 3.119,
+      "end": 3.296
+    },
+    {
+      "word": "phố",
+      "start": 3.296,
+      "end": 3.484
+    },
+    {
+      "word": "đá",
+      "start": 3.484,
+      "end": 3.72
+    },
+    {
+      "word": "ở",
+      "start": 3.72,
+      "end": 3.838
+    },
+    {
+      "word": "Strasbourg",
+      "start": 3.838,
+      "end": 4.345
+    },
+    {
+      "word": "và",
+      "start": 4.546,
+      "end": 4.793
+    },
+    {
+      "word": "bắt",
+      "start": 4.793,
+      "end": 4.958
+    },
+    {
+      "word": "đầu",
+      "start": 4.958,
+      "end": 5.124
+    },
+    {
+      "word": "nhảy",
+      "start": 5.124,
+      "end": 5.312
+    },
+    {
+      "word": "múa",
+      "start": 5.312,
+      "end": 5.548
+    },
+    {
+      "word": "không",
+      "start": 5.548,
+      "end": 5.713
+    },
+    {
+      "word": "ngừng",
+      "start": 5.713,
+      "end": 5.925
+    },
+    {
+      "word": "nghỉ",
+      "start": 5.925,
+      "end": 6.126
+    },
+    {
+      "word": "suốt",
+      "start": 6.126,
+      "end": 6.291
+    },
+    {
+      "word": "sáu",
+      "start": 6.291,
+      "end": 6.527
+    },
+    {
+      "word": "ngày",
+      "start": 6.527,
+      "end": 6.763
+    },
+    {
+      "word": "liền",
+      "start": 6.763,
+      "end": 7.034
+    },
+    {
+      "word": "Không",
+      "start": 7.924,
+      "end": 8.254
+    },
+    {
+      "word": "có",
+      "start": 8.254,
+      "end": 8.407
+    },
+    {
+      "word": "nhạc",
+      "start": 8.408,
+      "end": 8.702
+    },
+    {
+      "word": "Không",
+      "start": 9.49,
+      "end": 9.867
+    },
+    {
+      "word": "ai",
+      "start": 9.867,
+      "end": 10.138
+    },
+    {
+      "word": "ép",
+      "start": 10.138,
+      "end": 10.339
+    },
+    {
+      "word": "buộc",
+      "start": 10.339,
+      "end": 10.598
+    },
+    {
+      "word": "Nhưng",
+      "start": 11.388,
+      "end": 11.695
+    },
+    {
+      "word": "chỉ",
+      "start": 11.695,
+      "end": 11.813
+    },
+    {
+      "word": "một",
+      "start": 11.813,
+      "end": 12.001
+    },
+    {
+      "word": "tuần",
+      "start": 12.001,
+      "end": 12.178
+    },
+    {
+      "word": "sau",
+      "start": 12.178,
+      "end": 12.544
+    },
+    {
+      "word": "hơn",
+      "start": 12.697,
+      "end": 12.98
+    },
+    {
+      "word": "ba",
+      "start": 12.98,
+      "end": 13.157
+    },
+    {
+      "word": "mươi",
+      "start": 13.157,
+      "end": 13.275
+    },
+    {
+      "word": "người",
+      "start": 13.275,
+      "end": 13.44
+    },
+    {
+      "word": "khác",
+      "start": 13.44,
+      "end": 13.711
+    },
+    {
+      "word": "cũng",
+      "start": 13.711,
+      "end": 13.9
+    },
+    {
+      "word": "bị",
+      "start": 13.9,
+      "end": 14.006
+    },
+    {
+      "word": "cuốn",
+      "start": 14.006,
+      "end": 14.23
+    },
+    {
+      "word": "theo",
+      "start": 14.23,
+      "end": 14.549
+    },
+    {
+      "word": "rồi",
+      "start": 14.714,
+      "end": 14.997
+    },
+    {
+      "word": "lên",
+      "start": 14.997,
+      "end": 15.232
+    },
+    {
+      "word": "tới",
+      "start": 15.232,
+      "end": 15.398
+    },
+    {
+      "word": "hàng",
+      "start": 15.398,
+      "end": 15.61
+    },
+    {
+      "word": "trăm",
+      "start": 15.61,
+      "end": 15.787
+    },
+    {
+      "word": "người",
+      "start": 15.787,
+      "end": 16.082
+    },
+    {
+      "word": "Thay",
+      "start": 16.972,
+      "end": 17.196
+    },
+    {
+      "word": "vì",
+      "start": 17.196,
+      "end": 17.326
+    },
+    {
+      "word": "ngăn",
+      "start": 17.326,
+      "end": 17.55
+    },
+    {
+      "word": "lại",
+      "start": 17.55,
+      "end": 17.88
+    },
+    {
+      "word": "hội",
+      "start": 18.033,
+      "end": 18.21
+    },
+    {
+      "word": "đồng",
+      "start": 18.21,
+      "end": 18.387
+    },
+    {
+      "word": "thành",
+      "start": 18.387,
+      "end": 18.576
+    },
+    {
+      "word": "phố",
+      "start": 18.576,
+      "end": 18.823
+    },
+    {
+      "word": "lại",
+      "start": 18.823,
+      "end": 19.012
+    },
+    {
+      "word": "đưa",
+      "start": 19.012,
+      "end": 19.154
+    },
+    {
+      "word": "ra",
+      "start": 19.154,
+      "end": 19.295
+    },
+    {
+      "word": "quyết",
+      "start": 19.295,
+      "end": 19.496
+    },
+    {
+      "word": "định",
+      "start": 19.496,
+      "end": 19.708
+    },
+    {
+      "word": "điên",
+      "start": 19.708,
+      "end": 19.92
+    },
+    {
+      "word": "rồ",
+      "start": 19.92,
+      "end": 20.109
+    },
+    {
+      "word": "nhất",
+      "start": 20.109,
+      "end": 20.345
+    },
+    {
+      "word": "lịch",
+      "start": 20.345,
+      "end": 20.474
+    },
+    {
+      "word": "sử",
+      "start": 20.474,
+      "end": 20.899
+    },
+    {
+      "word": "Họ",
+      "start": 21.796,
+      "end": 22.02
+    },
+    {
+      "word": "dựng",
+      "start": 22.02,
+      "end": 22.256
+    },
+    {
+      "word": "hẳn",
+      "start": 22.256,
+      "end": 22.445
+    },
+    {
+      "word": "sân",
+      "start": 22.445,
+      "end": 22.645
+    },
+    {
+      "word": "khấu",
+      "start": 22.645,
+      "end": 22.845
+    },
+    {
+      "word": "gỗ",
+      "start": 22.846,
+      "end": 23.246
+    },
+    {
+      "word": "thuê",
+      "start": 23.388,
+      "end": 23.565
+    },
+    {
+      "word": "nhạc",
+      "start": 23.565,
+      "end": 23.812
+    },
+    {
+      "word": "công",
+      "start": 23.812,
+      "end": 23.954
+    },
+    {
+      "word": "thổi",
+      "start": 23.954,
+      "end": 24.131
+    },
+    {
+      "word": "sáo",
+      "start": 24.131,
+      "end": 24.367
+    },
+    {
+      "word": "đánh",
+      "start": 24.367,
+      "end": 24.544
+    },
+    {
+      "word": "trống",
+      "start": 24.544,
+      "end": 24.862
+    },
+    {
+      "word": "để",
+      "start": 25.027,
+      "end": 25.239
+    },
+    {
+      "word": "cả",
+      "start": 25.239,
+      "end": 25.404
+    },
+    {
+      "word": "đám",
+      "start": 25.404,
+      "end": 25.652
+    },
+    {
+      "word": "đông",
+      "start": 25.652,
+      "end": 25.817
+    },
+    {
+      "word": "nhảy",
+      "start": 25.817,
+      "end": 26.065
+    },
+    {
+      "word": "cho",
+      "start": 26.065,
+      "end": 26.23
+    },
+    {
+      "word": "hết",
+      "start": 26.23,
+      "end": 26.371
+    },
+    {
+      "word": "bệnh",
+      "start": 26.371,
+      "end": 26.678
+    },
+    {
+      "word": "Kết",
+      "start": 27.58,
+      "end": 27.851
+    },
+    {
+      "word": "quả",
+      "start": 27.851,
+      "end": 28.134
+    },
+    {
+      "word": "là",
+      "start": 28.134,
+      "end": 28.264
+    },
+    {
+      "word": "thảm",
+      "start": 28.264,
+      "end": 28.535
+    },
+    {
+      "word": "họa",
+      "start": 28.535,
+      "end": 28.889
+    },
+    {
+      "word": "Đám",
+      "start": 29.676,
+      "end": 30.006
+    },
+    {
+      "word": "đông",
+      "start": 30.006,
+      "end": 30.148
+    },
+    {
+      "word": "ngày",
+      "start": 30.148,
+      "end": 30.337
+    },
+    {
+      "word": "càng",
+      "start": 30.337,
+      "end": 30.561
+    },
+    {
+      "word": "điên",
+      "start": 30.561,
+      "end": 30.726
+    },
+    {
+      "word": "cuồng",
+      "start": 30.726,
+      "end": 30.997
+    },
+    {
+      "word": "đến",
+      "start": 30.997,
+      "end": 31.174
+    },
+    {
+      "word": "kiệt",
+      "start": 31.174,
+      "end": 31.327
+    },
+    {
+      "word": "sức",
+      "start": 31.327,
+      "end": 31.563
+    },
+    {
+      "word": "giữa",
+      "start": 31.563,
+      "end": 31.763
+    },
+    {
+      "word": "đêm",
+      "start": 31.763,
+      "end": 32.011
+    },
+    {
+      "word": "rực",
+      "start": 32.011,
+      "end": 32.164
+    },
+    {
+      "word": "lửa",
+      "start": 32.164,
+      "end": 32.542
+    },
+    {
+      "word": "Suốt",
+      "start": 33.436,
+      "end": 33.754
+    },
+    {
+      "word": "năm",
+      "start": 33.754,
+      "end": 33.955
+    },
+    {
+      "word": "trăm",
+      "start": 33.955,
+      "end": 34.132
+    },
+    {
+      "word": "năm",
+      "start": 34.132,
+      "end": 34.403
+    },
+    {
+      "word": "giới",
+      "start": 34.544,
+      "end": 34.769
+    },
+    {
+      "word": "khoa",
+      "start": 34.769,
+      "end": 34.945
+    },
+    {
+      "word": "học",
+      "start": 34.945,
+      "end": 35.122
+    },
+    {
+      "word": "tranh",
+      "start": 35.122,
+      "end": 35.311
+    },
+    {
+      "word": "cãi",
+      "start": 35.311,
+      "end": 35.712
+    },
+    {
+      "word": "do",
+      "start": 35.877,
+      "end": 36.101
+    },
+    {
+      "word": "nấm",
+      "start": 36.101,
+      "end": 36.337
+    },
+    {
+      "word": "cựa",
+      "start": 36.337,
+      "end": 36.549
+    },
+    {
+      "word": "gà",
+      "start": 36.549,
+      "end": 36.761
+    },
+    {
+      "word": "gây",
+      "start": 36.761,
+      "end": 36.962
+    },
+    {
+      "word": "ảo",
+      "start": 36.962,
+      "end": 37.127
+    },
+    {
+      "word": "giác",
+      "start": 37.127,
+      "end": 37.375
+    },
+    {
+      "word": "trong",
+      "start": 37.375,
+      "end": 37.599
+    },
+    {
+      "word": "bánh",
+      "start": 37.599,
+      "end": 37.811
+    },
+    {
+      "word": "mì",
+      "start": 37.811,
+      "end": 37.976
+    },
+    {
+      "word": "lúa",
+      "start": 37.976,
+      "end": 38.153
+    },
+    {
+      "word": "mạch",
+      "start": 38.153,
+      "end": 38.412
+    },
+    {
+      "word": "hay",
+      "start": 38.636,
+      "end": 38.849
+    },
+    {
+      "word": "do",
+      "start": 38.849,
+      "end": 38.978
+    },
+    {
+      "word": "cơn",
+      "start": 38.978,
+      "end": 39.179
+    },
+    {
+      "word": "cuồng",
+      "start": 39.179,
+      "end": 39.379
+    },
+    {
+      "word": "loạn",
+      "start": 39.379,
+      "end": 39.58
+    },
+    {
+      "word": "tập",
+      "start": 39.58,
+      "end": 39.78
+    },
+    {
+      "word": "thể",
+      "start": 39.78,
+      "end": 39.945
+    },
+    {
+      "word": "sau",
+      "start": 39.945,
+      "end": 40.134
+    },
+    {
+      "word": "nhiều",
+      "start": 40.134,
+      "end": 40.358
+    },
+    {
+      "word": "năm",
+      "start": 40.358,
+      "end": 40.547
+    },
+    {
+      "word": "đói",
+      "start": 40.547,
+      "end": 40.677
+    },
+    {
+      "word": "kém",
+      "start": 40.677,
+      "end": 41.054
+    },
+    {
+      "word": "Cuối",
+      "start": 41.956,
+      "end": 42.18
+    },
+    {
+      "word": "cùng",
+      "start": 42.18,
+      "end": 42.51
+    },
+    {
+      "word": "chính",
+      "start": 42.675,
+      "end": 42.888
+    },
+    {
+      "word": "quyền",
+      "start": 42.888,
+      "end": 43.112
+    },
+    {
+      "word": "phải",
+      "start": 43.112,
+      "end": 43.241
+    },
+    {
+      "word": "cấm",
+      "start": 43.241,
+      "end": 43.43
+    },
+    {
+      "word": "nhạc",
+      "start": 43.43,
+      "end": 43.701
+    },
+    {
+      "word": "đưa",
+      "start": 43.866,
+      "end": 44.067
+    },
+    {
+      "word": "họ",
+      "start": 44.067,
+      "end": 44.255
+    },
+    {
+      "word": "lên",
+      "start": 44.256,
+      "end": 44.432
+    },
+    {
+      "word": "đền",
+      "start": 44.432,
+      "end": 44.597
+    },
+    {
+      "word": "thờ",
+      "start": 44.597,
+      "end": 44.727
+    },
+    {
+      "word": "cầu",
+      "start": 44.727,
+      "end": 44.916
+    },
+    {
+      "word": "nguyện",
+      "start": 44.916,
+      "end": 45.293
+    },
+    {
+      "word": "và",
+      "start": 45.447,
+      "end": 45.623
+    },
+    {
+      "word": "dịch",
+      "start": 45.623,
+      "end": 45.824
+    },
+    {
+      "word": "nhảy",
+      "start": 45.824,
+      "end": 46.024
+    },
+    {
+      "word": "múa",
+      "start": 46.024,
+      "end": 46.237
+    },
+    {
+      "word": "bí",
+      "start": 46.237,
+      "end": 46.461
+    },
+    {
+      "word": "ẩn",
+      "start": 46.461,
+      "end": 46.649
+    },
+    {
+      "word": "biến",
+      "start": 46.649,
+      "end": 46.838
+    },
+    {
+      "word": "mất",
+      "start": 46.838,
+      "end": 47.05
+    },
+    {
+      "word": "không",
+      "start": 47.239,
+      "end": 47.475
+    },
+    {
+      "word": "để",
+      "start": 47.475,
+      "end": 47.569
+    },
+    {
+      "word": "lại",
+      "start": 47.569,
+      "end": 47.734
+    },
+    {
+      "word": "một",
+      "start": 47.734,
+      "end": 47.923
+    },
+    {
+      "word": "lời",
+      "start": 47.923,
+      "end": 48.123
+    },
+    {
+      "word": "giải",
+      "start": 48.123,
+      "end": 48.336
+    },
+    {
+      "word": "đáp",
+      "start": 48.336,
+      "end": 48.548
+    }
+  ],
+  "captions": [
+    {
+      "text": "Tháng bảy năm",
+      "start": 0.1,
+      "end": 0.678
+    },
+    {
+      "text": "1518 một người",
+      "start": 0.678,
+      "end": 2.388
+    },
+    {
+      "text": "phụ nữ bước",
+      "start": 2.388,
+      "end": 2.977
+    },
+    {
+      "text": "ra con phố",
+      "start": 2.977,
+      "end": 3.484
+    },
+    {
+      "text": "đá ở Strasbourg",
+      "start": 3.484,
+      "end": 4.345
+    },
+    {
+      "text": "và bắt đầu",
+      "start": 4.546,
+      "end": 5.124
+    },
+    {
+      "text": "nhảy múa không",
+      "start": 5.124,
+      "end": 5.713
+    },
+    {
+      "text": "ngừng nghỉ suốt",
+      "start": 5.713,
+      "end": 6.291
+    },
+    {
+      "text": "sáu ngày liền",
+      "start": 6.291,
+      "end": 7.034
+    },
+    {
+      "text": "Không có nhạc",
+      "start": 7.924,
+      "end": 8.702
+    },
+    {
+      "text": "Không ai ép",
+      "start": 9.49,
+      "end": 10.339
+    },
+    {
+      "text": "buộc",
+      "start": 10.339,
+      "end": 10.598
+    },
+    {
+      "text": "Nhưng chỉ một",
+      "start": 11.388,
+      "end": 12.001
+    },
+    {
+      "text": "tuần sau hơn",
+      "start": 12.001,
+      "end": 12.98
+    },
+    {
+      "text": "ba mươi người",
+      "start": 12.98,
+      "end": 13.44
+    },
+    {
+      "text": "khác cũng bị",
+      "start": 13.44,
+      "end": 14.006
+    },
+    {
+      "text": "cuốn theo rồi",
+      "start": 14.006,
+      "end": 14.997
+    },
+    {
+      "text": "lên tới hàng",
+      "start": 14.997,
+      "end": 15.61
+    },
+    {
+      "text": "trăm người",
+      "start": 15.61,
+      "end": 16.082
+    },
+    {
+      "text": "Thay vì ngăn",
+      "start": 16.972,
+      "end": 17.55
+    },
+    {
+      "text": "lại hội đồng",
+      "start": 17.55,
+      "end": 18.387
+    },
+    {
+      "text": "thành phố lại",
+      "start": 18.387,
+      "end": 19.012
+    },
+    {
+      "text": "đưa ra quyết",
+      "start": 19.012,
+      "end": 19.496
+    },
+    {
+      "text": "định điên rồ",
+      "start": 19.496,
+      "end": 20.109
+    },
+    {
+      "text": "nhất lịch sử",
+      "start": 20.109,
+      "end": 20.899
+    },
+    {
+      "text": "Họ dựng hẳn",
+      "start": 21.796,
+      "end": 22.445
+    },
+    {
+      "text": "sân khấu gỗ",
+      "start": 22.445,
+      "end": 23.246
+    },
+    {
+      "text": "thuê nhạc công",
+      "start": 23.388,
+      "end": 23.954
+    },
+    {
+      "text": "thổi sáo đánh",
+      "start": 23.954,
+      "end": 24.544
+    },
+    {
+      "text": "trống để cả",
+      "start": 24.544,
+      "end": 25.404
+    },
+    {
+      "text": "đám đông nhảy",
+      "start": 25.404,
+      "end": 26.065
+    },
+    {
+      "text": "cho hết bệnh",
+      "start": 26.065,
+      "end": 26.678
+    },
+    {
+      "text": "Kết quả là",
+      "start": 27.58,
+      "end": 28.264
+    },
+    {
+      "text": "thảm họa",
+      "start": 28.264,
+      "end": 28.889
+    },
+    {
+      "text": "Đám đông ngày",
+      "start": 29.676,
+      "end": 30.337
+    },
+    {
+      "text": "càng điên cuồng",
+      "start": 30.337,
+      "end": 30.997
+    },
+    {
+      "text": "đến kiệt sức",
+      "start": 30.997,
+      "end": 31.563
+    },
+    {
+      "text": "giữa đêm rực",
+      "start": 31.563,
+      "end": 32.164
+    },
+    {
+      "text": "lửa",
+      "start": 32.164,
+      "end": 32.542
+    },
+    {
+      "text": "Suốt năm trăm",
+      "start": 33.436,
+      "end": 34.132
+    },
+    {
+      "text": "năm giới khoa",
+      "start": 34.132,
+      "end": 34.945
+    },
+    {
+      "text": "học tranh cãi",
+      "start": 34.945,
+      "end": 35.712
+    },
+    {
+      "text": "do nấm cựa",
+      "start": 35.877,
+      "end": 36.549
+    },
+    {
+      "text": "gà gây ảo",
+      "start": 36.549,
+      "end": 37.127
+    },
+    {
+      "text": "giác trong bánh",
+      "start": 37.127,
+      "end": 37.811
+    },
+    {
+      "text": "mì lúa mạch",
+      "start": 37.811,
+      "end": 38.412
+    },
+    {
+      "text": "hay do cơn",
+      "start": 38.636,
+      "end": 39.179
+    },
+    {
+      "text": "cuồng loạn tập",
+      "start": 39.179,
+      "end": 39.78
+    },
+    {
+      "text": "thể sau nhiều",
+      "start": 39.78,
+      "end": 40.358
+    },
+    {
+      "text": "năm đói kém",
+      "start": 40.358,
+      "end": 41.054
+    },
+    {
+      "text": "Cuối cùng chính",
+      "start": 41.956,
+      "end": 42.888
+    },
+    {
+      "text": "quyền phải cấm",
+      "start": 42.888,
+      "end": 43.43
+    },
+    {
+      "text": "nhạc đưa họ",
+      "start": 43.43,
+      "end": 44.255
+    },
+    {
+      "text": "lên đền thờ",
+      "start": 44.256,
+      "end": 44.727
+    },
+    {
+      "text": "cầu nguyện và",
+      "start": 44.727,
+      "end": 45.623
+    },
+    {
+      "text": "dịch nhảy múa",
+      "start": 45.623,
+      "end": 46.237
+    },
+    {
+      "text": "bí ẩn biến",
+      "start": 46.237,
+      "end": 46.838
+    },
+    {
+      "text": "mất không để",
+      "start": 46.838,
+      "end": 47.569
+    },
+    {
+      "text": "lại một lời",
+      "start": 47.569,
+      "end": 48.123
+    },
+    {
+      "text": "giải đáp",
+      "start": 48.123,
+      "end": 48.548
+    }
+  ]
+}

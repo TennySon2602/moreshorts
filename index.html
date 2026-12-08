@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dịch Nhảy Múa 1518 (Strasbourg) · Baroque Pixel-in-3D Documentary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@700;800;900&family=Cinzel:wght@700;900&display=swap" rel="stylesheet" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at 25% 18%, #261614 0%, #0a0709 72%);
+      color: #f0e3cc;
+      font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+
+    #stage {
+      position: relative;
+      height: min(88vh, 820px);
+      aspect-ratio: 9 / 16;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #090608;
+      box-shadow: 0 28px 85px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(214, 162, 78, 0.38);
+    }
+    #stage canvas { width: 100%; height: 100%; display: block; }
+    #stage::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(circle at center, transparent 60%, rgba(10, 5, 8, 0.56) 100%);
+    }
+
+    #caption {
+      position: absolute;
+      left: 50%;
+      bottom: 9.5%;
+      transform: translateX(-50%);
+      width: 88%;
+      text-align: center;
+      font-family: 'Be Vietnam Pro', sans-serif;
+      font-weight: 900;
+      font-size: clamp(20px, 3.1vh, 31px);
+      line-height: 1.15;
+      color: #fff4d9;
+      pointer-events: none;
+      user-select: none;
+      z-index: 5;
+      -webkit-text-stroke: 2.2px #14080a;
+      paint-order: stroke fill;
+      text-shadow:
+        0 4px 0 #14080a,
+        0 0 16px rgba(176, 48, 28, 0.6),
+        0 8px 20px rgba(0, 0, 0, 0.9);
+      transition: opacity 0.08s ease;
+    }
+    #caption.pop { animation: capPop 0.14s cubic-bezier(0.22, 1.38, 0.36, 1) forwards; }
+    @keyframes capPop {
+      0% { transform: translateX(-50%) scale(0.86); }
+      100% { transform: translateX(-50%) scale(1.0); }
+    }
+
+    #shot-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      z-index: 5;
+      background: rgba(18, 9, 10, 0.74);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(214, 162, 78, 0.45);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #f2cb7e;
+      pointer-events: none;
+    }
+
+    #panel {
+      width: min(410px, 94vw);
+      background: rgba(20, 12, 13, 0.9);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(214, 162, 78, 0.28);
+      border-radius: 20px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      box-shadow: 0 22px 65px rgba(0, 0, 0, 0.65);
+    }
+    .docu-tag {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #e8b85c;
+      background: rgba(232, 184, 92, 0.12);
+      border: 1px solid rgba(232, 184, 92, 0.32);
+      padding: 3px 9px;
+      border-radius: 6px;
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-family: 'Cinzel', 'Be Vietnam Pro', serif;
+      font-size: 18px;
+      font-weight: 900;
+      color: #f7d894;
+      line-height: 1.3;
+    }
+    .sub { font-size: 12.2px; color: #c7b19e; line-height: 1.5; }
+    .btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    button {
+      background: #2b1818;
+      color: #f5e6cf;
+      border: 1px solid rgba(214, 162, 78, 0.25);
+      border-radius: 11px;
+      padding: 10px 12px;
+      font-family: 'Be Vietnam Pro', sans-serif;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    button:hover { background: #422324; border-color: rgba(242, 198, 109, 0.6); }
+    button.primary {
+      background: linear-gradient(135deg, #9e2222, #691215);
+      border-color: #e6a34c;
+      color: #fff4db;
+    }
+    button.primary:hover { filter: brightness(1.15); }
+    button.active { background: #d99b38; color: #16090b; border-color: #ffe399; }
+    button.recording { background: #d91c24; color: #fff; border-color: #ff8c8c; }
+
+    .scrubber-wrap { display: flex; flex-direction: column; gap: 6px; }
+    .scrubber-top { display: flex; justify-content: space-between; font-size: 11.5px; color: #ccb39b; font-weight: 700; }
+    input[type="range"] { width: 100%; accent-color: #d99b38; cursor: pointer; }
+
+    .pills-title {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #b89878;
+      margin-bottom: 8px;
+    }
+    #shot-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .shot-pill { padding: 6px 9px; font-size: 11px; font-weight: 700; border-radius: 8px; background: rgba(255, 224, 166, 0.06); }
+    .shot-pill.active { background: #9e2222; color: #fff3d6; border-color: #f2c26b; }
+
+    .specs {
+      border-top: 1px solid rgba(214, 162, 78, 0.18);
+      padding-top: 12px;
+      font-size: 11.6px;
+      color: #ba9f8b;
+      line-height: 1.55;
+    }
+    .specs b { color: #f5d89a; }
+  </style>
+</head>
+<body>
+  <div id="stage">
+    <div id="shot-badge">1. Strasbourg 1518</div>
+    <div id="caption"></div>
+  </div>
+
+  <aside id="panel">
+    <div>
+      <span class="docu-tag">📜 Phim Tài Liệu Lịch Sử Có Thật · 1518</span>
+      <h1>Dịch Nhảy Múa Strasbourg 1518</h1>
+      <p class="sub">Tóm tắt từ tư liệu lịch sử có thật về đại dịch kỳ bí ở Pháp năm 1518 — Nhân vật nguyên bản vẽ theo kỹ thuật <b>Pixel-Art Dark Baroque</b>, bối cảnh phố cổ dày đặc &amp; <b>14 NPC quần chúng sống động</b>.</p>
+    </div>
+
+    <div class="btn-row">
+      <button id="btn-play" class="primary">▶ Phát Phim Tài Liệu</button>
+      <button id="btn-restart">↻ Xem Lại</button>
+      <button id="btn-orbit">🌀 Xoay 3D Tự Do</button>
+      <button id="btn-record">⏺ Xuất WebM</button>
+    </div>
+
+    <div class="scrubber-wrap">
+      <div class="scrubber-top">
+        <span>Timeline (Space = Phát/Dừng)</span>
+        <span id="time-label">0:00.0 / 0:50.0</span>
+      </div>
+      <input id="scrubber" type="range" min="0" max="50" step="0.05" value="0" />
+    </div>
+
+    <div>
+      <div class="pills-title">Nhạc Nền Đã Chọn (Auto-Ducking)</div>
+      <div id="bgm-pills" style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px;">
+        <button class="shot-pill active" data-bgm="mystery">🎻 Hồ Sơ Huyền Bí (Bật)</button>
+        <button class="shot-pill" data-bgm="none">🔇 Tắt Nhạc</button>
+      </div>
+      <div class="scrubber-wrap">
+        <div class="scrubber-top">
+          <span>Âm lượng nhạc nền</span>
+          <span id="bgm-vol-label">28%</span>
+        </div>
+        <input id="bgm-vol" type="range" min="0" max="0.65" step="0.01" value="0.28" />
+      </div>
+    </div>
+
+    <div>
+      <div class="pills-title">Chuyển Nhanh Từng Cảnh</div>
+      <div id="shot-pills"></div>
+    </div>
+
+    <div class="specs">
+      <b>Nâng cấp theo yêu cầu của bạn:</b><br/>
+      • <b>Nhân vật gốc 100%:</b> Frau Troffea (khăn choàng đỏ, váy trung cổ) &amp; Thầy Thuốc Phục Hưng (mũ phớt rộng vành, kính đồng) — chỉ giữ kỹ thuật đổ bóng pixel-art kiểu Blasphemous.<br/>
+      • <b>Quần chúng &amp; Cảnh nền dày đặc:</b> 6 dãy nhà khung gỗ Fachwerk, tháp nhà thờ Strasbourg phía xa, xe bò, thùng rượu, đèn đường, cờ hội, kệ sách, 14 NPC dân làng/lính gác/nhạc công.<br/>
+      • <b>Tư liệu thật:</b> Kịch bản cô đọng từ tài liệu lịch sử *Dancing Plague of 1518*, giọng <code>vi-VN-NamMinhNeural</code>.
+    </div>
+  </aside>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

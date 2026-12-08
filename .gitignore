@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+assets/audio/parts/
+assets/audio/test.mp3
+assets/audio/bgm_investigation.mp3
+assets/audio/bgm_baroque_requiem.mp3
+out/*.mp4
+out/*.webm
+out/*.srt
+.DS_Store

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "doc-001",
+    "slug": "strasbourg-1518",
+    "title_vi": "Dịch Nhảy Múa Strasbourg 1518",
+    "source_doc": "Dancing Plague of 1518 (Strasbourg Chronicles / John Waller)",
+    "era": "1518 · Pháp",
+    "hook_angle": "Một người phụ nữ bước ra phố nhảy 6 ngày không nhạc, chính quyền thuê nhạc công khiến hàng trăm người phát điên."
+  },
+  {
+    "id": "doc-002",
+    "slug": "flannan-isles-1900",
+    "title_vi": "Bí Ẩn Ngọn Hải Đăng Flannan 1900",
+    "source_doc": "The Flannan Isles Lighthouse Disappearance (Scotland, 1900)",
+    "era": "1900 · Scotland",
+    "hook_angle": "Ba người gác hải đăng biến mất giữa đảo hoang, để lại bữa tối còn nóng và nhật ký ghi cơn bão không hề tồn tại."
+  },
+  {
+    "id": "doc-003",
+    "slug": "tanganyika-1962",
+    "title_vi": "Đại Dịch Cười Không Thể Dừng 1962",
+    "source_doc": "Tanganyika Laughter Epidemic of 1962 (Tanzania Medical Records)",
+    "era": "1962 · Tanzania",
+    "hook_angle": "Ba nữ sinh bỗng bật cười không ngừng, chỉ vài tuần sau hơn 1.000 người bị lây khiến 14 trường học phải đóng cửa."
+  },
+  {
+    "id": "doc-004",
+    "slug": "mary-celeste-1872",
+    "title_vi": "Con Tàu Ma Mary Celeste 1872",
+    "source_doc": "The Mystery of the Mary Celeste (Atlantic Ocean, 1872)",
+    "era": "1872 · Đại Tây Dương",
+    "hook_angle": "Con tàu trôi dạt giữa biển không một bóng người, nhưng lương thực đủ 6 tháng và đồ đạc vẫn nguyên vẹn."
+  },
+  {
+    "id": "doc-005",
+    "slug": "great-molasses-1919",
+    "title_vi": "Cơn Sóng Thần Mật Đường Boston 1919",
+    "source_doc": "The Great Molasses Flood of 1919 (Boston, Massachusetts)",
+    "era": "1919 · Boston",
+    "hook_angle": "Một bể chứa khổng lồ phát nổ tạo cơn sóng mật đường cao 7 mét lao đi 56 km/h nuốt chửng cả khu phố."
+  },
+  {
+    "id": "doc-006",
+    "slug": "voynich-manuscript",
+    "title_vi": "Cuốn Sách Không Ai Đọc Được Suốt 600 Năm",
+    "source_doc": "The Voynich Manuscript (Yale Beinecke Library)",
+    "era": "Thế kỷ 15 · Châu Âu",
+    "hook_angle": "Cuốn bản thảo 240 trang vẽ đầy loài cây không tồn tại trên Trái Đất, đánh bại cả những mật mã gia giỏi nhất Thế chiến II."
+  },
+  {
+    "id": "doc-007",
+    "slug": "green-children-woolpit",
+    "title_vi": "Hai Đứa Trẻ Da Xanh Ở Làng Woolpit",
+    "source_doc": "The Green Children of Woolpit (12th-century English Chronicles)",
+    "era": "Thế kỷ 12 · Anh",
+    "hook_angle": "Hai đứa trẻ có làn da xanh lục bước ra từ hố bẫy sói, chỉ ăn đậu sống và nói thứ ngôn ngữ chưa từng ai nghe thấy."
+  },
+  {
+    "id": "doc-008",
+    "slug": "lead-masks-1966",
+    "title_vi": "Vụ Án Hai Chiếc Mặt Nạ Chì 1966",
+    "source_doc": "Lead Masks Case of Morro do Vintém (Brazil, 1966)",
+    "era": "1966 · Brazil",
+    "hook_angle": "Hai kỹ sư được tìm thấy tử vong trên đỉnh đồi trong bộ vest chỉnh tề, đeo mặt nạ chì kèm mảnh giấy hẹn đúng 16 giờ 30."
+  },
+  {
+    "id": "doc-009",
+    "slug": "tarrare-1793",
+    "title_vi": "Người Đàn Ông Không Bao Giờ No Năm 1793",
+    "source_doc": "The Medical Case of Tarrare (French Military Archives, 1793)",
+    "era": "1793 · Pháp",
+    "hook_angle": "Một binh sĩ Pháp có thể ăn khẩu phần của 15 người cùng lúc nhưng vẫn gầy trơ xương và được dùng làm điệp viên nuốt mật thư."
+  },
+  {
+    "id": "doc-010",
+    "slug": "tunguska-1908",
+    "title_vi": "Vụ Nổ Xóa Sổ 80 Triệu Cây Rừng Không Hố Bom",
+    "source_doc": "The Tunguska Event of 1908 (Siberia, Russia)",
+    "era": "1908 · Siberia",
+    "hook_angle": "Vụ nổ mạnh gấp nghìn lần bom Hiroshima san phẳng 2.000 km2 rừng Siberia, nhưng các nhà thám hiểm không tìm thấy một mảnh thiên thạch nào."
+  },
+  {
+    "id": "doc-011",
+    "slug": "emu-war-1932",
+    "title_vi": "Cuộc Chiến Quân Đội Úc Thua 20.000 Con Đà Điểu",
+    "source_doc": "The Great Emu War of 1932 (Western Australia)",
+    "era": "1932 · Úc",
+    "hook_angle": "Chính phủ Úc điều lính mang súng máy đối đầu đàn đà điểu Emu, bắn hàng nghìn viên đạn nhưng buộc phải rút quân."
+  },
+  {
+    "id": "doc-012",
+    "slug": "year-without-summer-1816",
+    "title_vi": "Năm 1816 Không Có Mùa Hè",
+    "source_doc": "1816: The Year Without a Summer (Mount Tambora Eruption)",
+    "era": "1816 · Toàn Cầu",
+    "hook_angle": "Giữa tháng 6 năm 1816, tuyết rơi dày đặc khắp châu Âu và Mỹ, bầu trời chuyển vàng xám và sinh ra tiểu thuyết Frankenstein."
+  },
+  {
+    "id": "doc-013",
+    "slug": "paris-great-stink-1858",
+    "title_vi": "Mùa Hè Khiến Cả London Suýt Bỏ Hoang 1858",
+    "source_doc": "The Great Stink of London 1858 (Joseph Bazalgette Documentary)",
+    "era": "1858 · London",
+    "hook_angle": "Dòng sông Thames sôi sục bốc mùi đến mức Quốc hội Anh phải tẩm vôi lên rèm cửa và xây cả hệ thống cống ngầm vĩ đại nhất lịch sử."
+  },
+  {
+    "id": "doc-014",
+    "slug": "wow-signal-1977",
+    "title_vi": "Tín Hiệu 72 Giây Từ Ngoài Không Gian 1977",
+    "source_doc": "The Wow! Signal (Big Ear Radio Observatory, 1977)",
+    "era": "1977 · Ohio",
+    "hook_angle": "Một tín hiệu vô tuyến mạnh gấp 30 lần nền vũ trụ vang lên đúng 72 giây, khiến nhà thiên văn khoanh đỏ chữ Wow và không bao giờ lặp lại."
+  },
+  {
+    "id": "doc-015",
+    "slug": "dyatlov-pass-1959",
+    "title_vi": "Đêm Kinh Hoàng Ở Đèo Dyatlov 1959",
+    "source_doc": "The Dyatlov Pass Incident (Ural Mountains, 1959)",
+    "era": "1959 · Liên Xô",
+    "hook_angle": "Chín nhà leo núi rạch lều từ bên trong, chạy chân trần ra tuyết âm 30 độ giữa đêm vì một nỗi kinh hoàng chưa từng có lời giải trọn vẹn."
+  }
+]
