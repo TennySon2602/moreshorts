@@ -1,25 +1,25 @@
-name: Auto-Generate Unique Documentary Short (VN · Dark Baroque 3D)
+name: Auto-Generate 30s Computer Networking Short (Isometric 3D · VN)
 
 on:
   workflow_dispatch:
     inputs:
       topic_slug:
-        description: "Optional specific unused slug from episodes/topic_pool.json (leave empty for auto-pick)"
+        description: "Optional unused slug from episodes/topic_pool.json (blank = auto-pick)"
         required: false
         default: ""
       render_mp4:
-        description: "Render final 1080x1920 MP4 headlessly with Playwright + FFmpeg"
+        description: "Render final 1080x1920 30s MP4 with Playwright + FFmpeg"
         type: boolean
         default: true
-  # Uncomment below once your channels & tokens are ready for daily autopilot!
+  # Uncomment for daily automated generation once channels & tokens are added:
   # schedule:
-  #   - cron: "0 11 * * *"  # 18:00 GMT+7 every day
+  #   - cron: "0 11 * * *"
 
 permissions:
   contents: write
 
 jobs:
-  produce-unique-short:
+  produce-networking-short:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -33,14 +33,14 @@ jobs:
       - name: Install FFmpeg & Python dependencies
         run: |
           sudo apt-get update -y
-          sudo apt-get install -y ffmpeg fonts-noto fonts-dejavu-core
+          sudo apt-get install -y ffmpeg fonts-noto
           pip install -r requirements.txt
           if [ "${{ inputs.render_mp4 != 'false' }}" = "true" ]; then
             pip install playwright
             playwright install chromium --with-deps
           fi
 
-      - name: Generate strictly non-duplicate documentary episode
+      - name: Generate strictly non-duplicate 30s Networking episode
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
@@ -50,21 +50,20 @@ jobs:
             python scripts/generate_unique_episode.py
           fi
 
-      - name: Build Vietnamese voiceover, timings & locked documentary BGM
+      - name: Build synced 30s ASMR Tech Foley audio & activate episode
         run: python scripts/build_episode.py --latest
 
-      - name: Render 1080x1920 MP4 with Auto-Ducking BGM & Vietnamese Captions
+      - name: Render 1080x1920 30s MP4
         if: ${{ inputs.render_mp4 != 'false' }}
-        run: python scripts/render_headless_mp4.py --fps 24
+        run: python scripts/render_headless_mp4.py --fps 30
 
       - name: Upload finished Shorts MP4 Artifact
         if: ${{ inputs.render_mp4 != 'false' }}
         uses: actions/upload-artifact@v4
         with:
-          name: unique-documentary-short-mp4
+          name: networking-short-30s-mp4
           path: |
             out/*.mp4
-            out/*.srt
             episodes/active.json
 
       - name: Commit updated Anti-Duplicate Ledger back to repo
@@ -72,12 +71,10 @@ jobs:
           git config user.name "moreshorts-bot"
           git config user.email "bot@moreshorts.local"
           git add history/produced_episodes.json episodes/
-          git diff --cached --quiet || git commit -m "chore: log produced unique episode [skip ci]"
+          git diff --cached --quiet || git commit -m "chore: log produced networking short [skip ci]"
           git push
 
-      # ====================================================================
-      # FUTURE AUTO-PUBLISH HOOK (Add your channel tokens in GitHub Secrets)
-      # ====================================================================
+      # Future auto-upload hooks (uncomment after adding channel secrets):
       # - name: Upload to YouTube Shorts / TikTok
       #   env:
       #     YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}

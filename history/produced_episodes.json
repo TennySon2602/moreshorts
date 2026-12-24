@@ -1,23 +1,15 @@
 {
-  "version": 1,
-  "description": "Anti-duplicate ledger. Every produced episode is hashed and logged here so neither local runs nor GitHub Actions ever repeat a topic or script.",
+  "version": 2,
+  "domain": "computer-networking-30s",
+  "description": "Anti-duplicate ledger for 30s Computer Networking Shorts. Blocks repeated topics, slugs, script hashes, and 3-gram overlap >= 18%.",
   "episodes": [
     {
-      "topic_id": "doc-001",
-      "slug": "strasbourg-1518",
-      "title_vi": "Dịch Nhảy Múa Strasbourg 1518",
-      "script_sha256": "c6f3e21b8e2f4b86a17c01518d0c7e1a",
-      "tokens_sample": [
-        "tháng bảy năm 1518",
-        "người phụ nữ bước ra",
-        "strasbourg",
-        "nhảy múa không ngừng nghỉ",
-        "hội đồng thành phố",
-        "thuê nhạc công",
-        "nấm cựa gà",
-        "cuồng loạn tập thể"
-      ],
-      "produced_at": "2026-12-09T01:35:00+07:00",
+      "topic_id": "net-001",
+      "slug": "net-001-core-networking",
+      "series_title": "6 KHÁI NIỆM MẠNG MÁY TÍNH",
+      "script_sha256": "init-net-001",
+      "concepts": ["DHCP", "DNS", "IP & ROUTER", "TCP HANDSHAKE", "NAT GATEWAY", "HTTPS / TLS"],
+      "produced_at": "2026-12-24T17:28:00+07:00",
       "status": "produced"
     }
   ]
